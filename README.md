@@ -2,7 +2,7 @@
 
 **Small hardware. Big memories.**
 
-An experimental, low-cost, open-source handheld gaming system by **SyntaxError Interactive**.
+An experimental, low-cost, open-source handheld gaming system
 
 BYTE aims to turn inexpensive and recycled electronics into a customizable retro gaming console. Instead of designing every component from scratch, the first prototype will explore reusing parts from an old SUP Game 400-in-1 and replacing its original processing hardware with an ESP32-S3.
 
