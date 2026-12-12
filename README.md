@@ -92,4 +92,4 @@ Ideas, bug reports, documentation improvements and technical feedback are welcom
 
 **BYTE — Build. Reuse. Play.**
 
-*An independent project by SyntaxError Interactive.*
+*An independent project by Fireson.*
